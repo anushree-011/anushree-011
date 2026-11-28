@@ -4,6 +4,6 @@ Welcome to my GitHub profile!
 
 ## 🌐 My Portfolio
 
-[Explore my portfolio](https://github.com/anushree-011/Portfolio/tree/main/green-flags-only-main/green-flags-only-main)
+[Explore my Mainframe portfolio](https://github.com/anushree-011/Portfolio/tree/main/mainframe_Portfolio-main/mainframe_Portfolio-main)
 
-My portfolio website files are in the [`green-flags-only-main`](https://github.com/anushree-011/Portfolio/tree/main/green-flags-only-main/green-flags-only-main) folder of my [Portfolio repository](https://github.com/anushree-011/Portfolio).
+[View the portfolio website source (`index.html`)](https://github.com/anushree-011/Portfolio/blob/main/mainframe_Portfolio-main/mainframe_Portfolio-main/index.html)
