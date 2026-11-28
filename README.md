@@ -1,45 +1,24 @@
-# Hi, I'm Anushree 👋
+# mainframe_Portfolio
 
-### Developer • Problem Solver • Builder
+**Live site → https://anushree-011.github.io/Portfolio/mainframe_Portfolio-main/mainframe_Portfolio-main/**
 
-I turn ideas into practical, polished digital experiences.
+An immersive, underwater-themed portfolio for **Anushree S**, Software Developer at IBM.
+Scroll to dive from the surface to the abyss: a refracting 3D glass droplet, a live water
+shader with cursor ripples, scroll-driven animations, and a single ambient track that
+muffles as you go deeper.
 
-[![View My Portfolio](https://img.shields.io/badge/VIEW_MY_PORTFOLIO-0A0F1C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anushree-011/Portfolio/tree/main/mainframe_Portfolio-main/mainframe_Portfolio-main)
+## Built with
 
----
+- [Three.js](https://threejs.org/) — glass droplet, water caustics shader, bubbles
+- [GSAP ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) — scroll animations and pinned horizontal projects
+- [Lenis](https://lenis.darkroom.engineering/) — smooth scrolling
+- Web Audio API — depth-based low-pass filter on the music
 
-## 🚀 Featured Portfolio
+## Run locally
 
-<table>
-  <tr>
-    <td width="180" align="center">
-      <img src="https://github.com/anushree-011.png" width="150" alt="Anushree" />
-    </td>
-    <td>
-      <h3>Mainframe Portfolio</h3>
-      <p>A polished personal portfolio showcasing my projects, skills, and work.</p>
-      <p>
-        <a href="https://github.com/anushree-011/Portfolio/tree/main/mainframe_Portfolio-main/mainframe_Portfolio-main"><strong>Explore Portfolio Folder →</strong></a><br>
-        <a href="https://github.com/anushree-011/Portfolio/blob/main/mainframe_Portfolio-main/mainframe_Portfolio-main/index.html"><strong>View Website Source →</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+```sh
+cd mainframe_Portfolio-main/mainframe_Portfolio-main
+python -m http.server 5517
+```
 
----
-
-## 🛠️ Skills & Tools
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
----
-
-## 📫 Connect
-
-- [GitHub](https://github.com/anushree-011)
-- [Portfolio Repository](https://github.com/anushree-011/Portfolio)
+Then open http://127.0.0.1:5517/. A local server is needed for the depth-muffled audio; opening `index.html` directly still works, with the music unfiltered.
